@@ -1,0 +1,21 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Output files
+output/
+results/
+*.png
+*.jpg
+*.jpeg
+
+# Large media (opsional, hapus jika ingin ikut push)
+# *.mp4
+
+# OS
+.DS_Store
+Thumbs.db
